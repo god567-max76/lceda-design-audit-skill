@@ -1,0 +1,110 @@
+{
+  "board": "Board_1",
+  "records": [
+    {
+      "type": "component",
+      "refdes": "J1",
+      "footprint": "USB-C-SMD"
+    },
+    {
+      "type": "component",
+      "refdes": "U1",
+      "footprint": "LQFP-48"
+    },
+    {
+      "type": "component",
+      "refdes": "U2",
+      "footprint": "SOT-223"
+    },
+    {
+      "type": "component",
+      "refdes": "U3",
+      "footprint": "SOIC-16"
+    },
+    {
+      "type": "component",
+      "refdes": "U4",
+      "footprint": "SOIC-8"
+    },
+    {
+      "type": "component",
+      "refdes": "U5",
+      "footprint": "QFN-24"
+    },
+    {
+      "type": "component",
+      "refdes": "Y1",
+      "footprint": "SMD-3225"
+    },
+    {
+      "type": "component",
+      "refdes": "C1",
+      "footprint": "C0603"
+    },
+    {
+      "type": "component",
+      "refdes": "C2",
+      "footprint": "C0603"
+    },
+    {
+      "type": "component",
+      "refdes": "C3",
+      "footprint": "C0603"
+    },
+    {
+      "type": "component",
+      "refdes": "C5",
+      "footprint": "C0805"
+    },
+    {
+      "type": "component",
+      "refdes": "C6",
+      "footprint": "C0603"
+    },
+    {
+      "type": "component",
+      "refdes": "C7",
+      "footprint": "C0805"
+    },
+    {
+      "type": "component",
+      "refdes": "R1",
+      "footprint": "R0603"
+    },
+    {
+      "type": "component",
+      "refdes": "R2",
+      "footprint": "R0603"
+    },
+    {
+      "type": "component",
+      "refdes": "R5",
+      "footprint": "R0603"
+    },
+    {
+      "type": "component",
+      "refdes": "R6",
+      "footprint": "R0603"
+    },
+    {
+      "type": "component",
+      "refdes": "L1",
+      "footprint": "L0805"
+    },
+    {
+      "type": "component",
+      "refdes": "D1",
+      "footprint": "SMA"
+    },
+    {
+      "type": "component",
+      "refdes": "R3",
+      "footprint": "R0603"
+    },
+    {
+      "type": "component",
+      "refdes": "R4",
+      "footprint": "R0603"
+    }
+  ]
+}

@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36143502/README.md)
-# eprj3-circuit-review
+# lceda-design-audit-skill
 
 **嘉立创 EDA 专业版 · AI 电路意图与改版审查 Skill**
 
@@ -48,7 +47,7 @@
 ## 目录结构
 
 ```
-eprj3-circuit-review/
+lceda-design-audit-skill/          # 仓库根即 Skill 根
 ├── SKILL.md                       # Agent 编排协议（<150 行）
 ├── README.md                      # 本文件
 ├── LICENSE                        # MIT
