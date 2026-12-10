@@ -1,0 +1,5 @@
+{
+  "name": "c1_mcu_board",
+  "client_version": "4.1.78",
+  "drc_summary": { "available": true, "error_count": 0, "warning_count": 0 }
+}

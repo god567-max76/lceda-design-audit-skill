@@ -1,0 +1,62 @@
+{
+  "sheet": "Sheet_1",
+  "records": [
+    { "type": "component", "refdes": "J1", "name": "TYPE-C-16P", "value": "USB-C", "footprint": "USB-C-SMD",
+      "pins": [
+        { "pin": "A1", "pin_name": "GND",  "net": "GND" },
+        { "pin": "A4", "pin_name": "VBUS", "net": "+5V" },
+        { "pin": "A5", "pin_name": "CC1",  "net": null },
+        { "pin": "B5", "pin_name": "CC2",  "net": null },
+        { "pin": "A6", "pin_name": "D+",   "net": "USB_DP" },
+        { "pin": "A7", "pin_name": "D-",   "net": "USB_DM" }
+      ] },
+
+    { "type": "component", "refdes": "U1", "name": "STM32F103C8T6", "value": "STM32F103C8T6", "footprint": "LQFP-48",
+      "pins": [
+        { "pin": "9",  "pin_name": "VDDA", "net": "+3V3" },
+        { "pin": "10", "pin_name": "VDD",  "net": "+3V3" },
+        { "pin": "11", "pin_name": "VSS",  "net": "GND" },
+        { "pin": "30", "pin_name": "TX",   "net": "UART1_TX" },
+        { "pin": "31", "pin_name": "RX",   "net": "UART1_RX" },
+        { "pin": "42", "pin_name": "SCL",  "net": "I2C_SCL" },
+        { "pin": "43", "pin_name": "SDA",  "net": "I2C_SDA" }
+      ] },
+
+    { "type": "component", "refdes": "U2", "name": "AMS1117-3.3", "value": "AMS1117-3.3", "footprint": "SOT-223",
+      "pins": [
+        { "pin": "1", "pin_name": "GND",  "net": "GND" },
+        { "pin": "2", "pin_name": "VOUT", "net": "+3V3" },
+        { "pin": "3", "pin_name": "VIN",  "net": "+5V" }
+      ] },
+
+    { "type": "component", "refdes": "U6", "name": "UNKNOWN-IC", "value": "UNKNOWN-IC", "footprint": "SOIC-8",
+      "pins": [
+        { "pin": "1", "pin_name": null, "net": "+3V3" },
+        { "pin": "2", "pin_name": null, "net": "UART1_TX" },
+        { "pin": "3", "pin_name": null, "net": "I2C_SDA" },
+        { "pin": "4", "pin_name": null, "net": "GND" }
+      ] },
+
+    { "type": "component", "refdes": "U7", "name": "SENSOR-MOD", "value": "SENSOR-MOD", "footprint": "MODULE-4P",
+      "pins": [
+        { "pin": "1", "pin_name": null, "net": "+3V3" },
+        { "pin": "2", "pin_name": null, "net": "GND" },
+        { "pin": "3", "pin_name": null, "net": "I2C_SCL" },
+        { "pin": "4", "pin_name": null, "net": null }
+      ] },
+
+    { "type": "component", "refdes": "C3", "name": "CAP", "value": "100nF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+3V3" }, { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C5", "name": "CAP", "value": "10uF", "footprint": "C0805",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+5V" },  { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+
+    { "type": "netlabel", "net": "GND" },
+    { "type": "netlabel", "net": "+5V" },
+    { "type": "netlabel", "net": "+3V3" },
+
+    { "type": "bus_entry", "bus": "UNKNOWN_BUS", "note": "record type not understood by the parser" },
+    { "type": "design_rule_block", "note": "record type not understood by the parser" },
+
+    { "type": "text", "value": "C3 sample: no .epcb2 board file, several components lack pin names, unknown record types present" }
+  ]
+}

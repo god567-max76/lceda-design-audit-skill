@@ -1,0 +1,44 @@
+{
+  "findings": [
+    {
+      "title": "Type-C CC1/CC2 悬空，未接 5.1kΩ 下拉电阻",
+      "severity": "must_fix",
+      "domain": "usb_typec",
+      "refdes": ["J1"],
+      "pins": ["J1.A5", "J1.B5"],
+      "nets": ["NC_UNCONNECTED"],
+      "reasoning": "J1 的 CC1(A5) 与 CC2(B5) 引脚均为 NC_UNCONNECTED，所在网络无任何电阻位号。Type-C 供电端通过 CC 脚识别受电设备，缺少下拉电阻时 VBUS 不会供电。",
+      "suggestion": "为 CC1 与 CC2 各补一颗独立的 5.1kΩ 下拉电阻到 GND"
+    },
+    {
+      "title": "UART TX 直连 TX，方向错误",
+      "severity": "must_fix",
+      "domain": "uart_bus",
+      "refdes": ["U1", "U3"],
+      "pins": ["U1.30", "U3.2"],
+      "nets": ["UART1_TX"],
+      "reasoning": "网络 UART1_TX 的成员为 U1.30(pin_name=TX) 与 U3.2(pin_name=TX)，两端均为发送脚，无人接收。正确连接应为一方 TX 接另一方 RX。",
+      "suggestion": "将 U3 的 TX 改接到 UART1_RX，与 U1 的 RX 交叉"
+    },
+    {
+      "title": "I2C 总线缺失上拉电阻",
+      "severity": "must_fix",
+      "domain": "i2c_bus",
+      "refdes": ["U1", "U5"],
+      "pins": ["U1.42", "U1.43", "U5.3", "U5.4"],
+      "nets": ["I2C_SCL", "I2C_SDA"],
+      "reasoning": "I2C_SCL 与 I2C_SDA 两个网络的成员仅有 U1 与 U5 的引脚，无任何电阻位号接到电源轨。开漏总线无上拉无法拉高，通信完全失效。",
+      "suggestion": "为 SDA 与 SCL 各补一颗上拉电阻到 +3V3"
+    },
+    {
+      "title": "LDO EN 使能脚悬空",
+      "severity": "must_fix",
+      "domain": "power_ldo",
+      "refdes": ["U2"],
+      "pins": ["U2.4"],
+      "nets": ["NC_UNCONNECTED"],
+      "reasoning": "U2(AMS1117-3.3) 的 EN 引脚为 NC_UNCONNECTED，无上拉也无下拉。EN 状态不确定时芯片可能不启动，+3V3 无输出。",
+      "suggestion": "将 EN 上拉至 VIN，或按手册要求接固定电平"
+    }
+  ]
+}

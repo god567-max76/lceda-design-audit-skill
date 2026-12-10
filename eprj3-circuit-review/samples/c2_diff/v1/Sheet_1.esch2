@@ -1,0 +1,108 @@
+{
+  "sheet": "Sheet_1",
+  "records": [
+    { "type": "component", "refdes": "J1", "name": "TYPE-C-16P", "value": "USB-C", "footprint": "USB-C-SMD",
+      "pins": [
+        { "pin": "A1", "pin_name": "GND",  "net": "GND" },
+        { "pin": "A4", "pin_name": "VBUS", "net": "+5V" },
+        { "pin": "A5", "pin_name": "CC1",  "net": null },
+        { "pin": "A6", "pin_name": "D+",   "net": "USB_DP" },
+        { "pin": "A7", "pin_name": "D-",   "net": "USB_DM" },
+        { "pin": "B4", "pin_name": "VBUS", "net": "+5V" },
+        { "pin": "B5", "pin_name": "CC2",  "net": null },
+        { "pin": "B6", "pin_name": "D+",   "net": "USB_DP" },
+        { "pin": "B7", "pin_name": "D-",   "net": "USB_DM" }
+      ] },
+
+    { "type": "component", "refdes": "U1", "name": "STM32F103C8T6", "value": "STM32F103C8T6", "footprint": "LQFP-48",
+      "pins": [
+        { "pin": "7",  "pin_name": "NRST",    "net": "NRST" },
+        { "pin": "9",  "pin_name": "VDDA",    "net": "+3V3" },
+        { "pin": "10", "pin_name": "VDD",     "net": "+3V3" },
+        { "pin": "11", "pin_name": "VSS",     "net": "GND" },
+        { "pin": "5",  "pin_name": "OSC_IN",  "net": "OSC_IN" },
+        { "pin": "6",  "pin_name": "OSC_OUT", "net": "OSC_OUT" },
+        { "pin": "30", "pin_name": "TX",      "net": "UART1_TX" },
+        { "pin": "31", "pin_name": "RX",      "net": "UART1_RX" },
+        { "pin": "42", "pin_name": "SCL",     "net": "I2C_SCL" },
+        { "pin": "43", "pin_name": "SDA",     "net": "I2C_SDA" },
+        { "pin": "44", "pin_name": "BOOT0",   "net": "BOOT0" }
+      ] },
+
+    { "type": "component", "refdes": "U2", "name": "AMS1117-3.3", "value": "AMS1117-3.3", "footprint": "SOT-223",
+      "pins": [
+        { "pin": "1", "pin_name": "GND",  "net": "GND" },
+        { "pin": "2", "pin_name": "VOUT", "net": "+3V3" },
+        { "pin": "3", "pin_name": "VIN",  "net": "+5V" },
+        { "pin": "4", "pin_name": "EN",   "net": null }
+      ] },
+
+    { "type": "component", "refdes": "U3", "name": "CH340G", "value": "CH340G", "footprint": "SOIC-16",
+      "pins": [
+        { "pin": "1",  "pin_name": "GND", "net": "GND" },
+        { "pin": "2",  "pin_name": "TX",  "net": "UART1_TX" },
+        { "pin": "3",  "pin_name": "RX",  "net": "UART1_RX" },
+        { "pin": "4",  "pin_name": "VCC", "net": "+5V" },
+        { "pin": "5",  "pin_name": "D+",  "net": "USB_DP" },
+        { "pin": "6",  "pin_name": "D-",  "net": "USB_DM" }
+      ] },
+
+    { "type": "component", "refdes": "U4", "name": "MP1584EN", "value": "MP1584EN", "footprint": "SOIC-8",
+      "pins": [
+        { "pin": "1", "pin_name": "BST", "net": "BST" },
+        { "pin": "2", "pin_name": "VIN", "net": "VIN_12V" },
+        { "pin": "3", "pin_name": "SW",  "net": "SW" },
+        { "pin": "4", "pin_name": "GND", "net": "GND" },
+        { "pin": "5", "pin_name": "FB",  "net": "FB" },
+        { "pin": "6", "pin_name": "EN",  "net": "VIN_12V" }
+      ] },
+
+    { "type": "component", "refdes": "U5", "name": "MPU6050", "value": "MPU6050", "footprint": "QFN-24",
+      "pins": [
+        { "pin": "1",  "pin_name": "VCC", "net": "+3V3" },
+        { "pin": "2",  "pin_name": "GND", "net": "GND" },
+        { "pin": "3",  "pin_name": "SCL", "net": "I2C_SCL" },
+        { "pin": "4",  "pin_name": "SDA", "net": "I2C_SDA" }
+      ] },
+
+    { "type": "component", "refdes": "Y1", "name": "XTAL-8MHz", "value": "8MHz", "footprint": "SMD-3225",
+      "pins": [
+        { "pin": "1", "pin_name": "XTAL1", "net": "OSC_IN" },
+        { "pin": "2", "pin_name": "XTAL2", "net": "OSC_OUT" }
+      ] },
+
+    { "type": "component", "refdes": "C1", "name": "CAP", "value": "20pF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "OSC_IN" },  { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C2", "name": "CAP", "value": "20pF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "OSC_OUT" }, { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C3", "name": "CAP", "value": "100nF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+3V3" },    { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C4", "name": "CAP", "value": "100nF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+3V3" },    { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C5", "name": "CAP", "value": "10uF", "footprint": "C0805",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+5V" },     { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C6", "name": "CAP", "value": "100nF", "footprint": "C0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "NRST" },    { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "C7", "name": "CAP", "value": "22uF", "footprint": "C0805",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+5V" },     { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+
+    { "type": "component", "refdes": "R1", "name": "RES", "value": "10k", "footprint": "R0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+3V3" },    { "pin": "2", "pin_name": "2", "net": "NRST" } ] },
+    { "type": "component", "refdes": "R2", "name": "RES", "value": "10k", "footprint": "R0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "BOOT0" },   { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "R5", "name": "RES", "value": "10k", "footprint": "R0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "FB" },      { "pin": "2", "pin_name": "2", "net": "GND" } ] },
+    { "type": "component", "refdes": "R6", "name": "RES", "value": "10k", "footprint": "R0603",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "+5V" },     { "pin": "2", "pin_name": "2", "net": "FB" } ] },
+
+    { "type": "component", "refdes": "L1", "name": "IND", "value": "10uH", "footprint": "L0805",
+      "pins": [ { "pin": "1", "pin_name": "1", "net": "SW" },      { "pin": "2", "pin_name": "2", "net": "+5V" } ] },
+    { "type": "component", "refdes": "D1", "name": "SS34", "value": "SS34", "footprint": "SMA",
+      "pins": [ { "pin": "1", "pin_name": "A", "net": "SW" },      { "pin": "2", "pin_name": "K", "net": "GND" } ] },
+
+    { "type": "netlabel", "net": "GND" },
+    { "type": "netlabel", "net": "+5V" },
+    { "type": "netlabel", "net": "+3V3" },
+    { "type": "text", "value": "C1 sample: official DRC reports 0 errors; 4 functional defects injected" }
+  ]
+}
